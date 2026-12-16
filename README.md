@@ -5,6 +5,11 @@ sacan turno eligiendo servicio y horario disponible, reciben confirmación y
 recordatorio por correo, y un administrador gestiona la agenda completa con
 métricas del negocio.
 
+Nació como proyecto piloto para un cliente real dentro de un equipo de desarrollo.
+Cuando el cliente se retiró, lo continué y lo terminé como trabajo práctico
+integrador en la UTN Mendoza, sumando automatizaciones con n8n e integración
+continua con GitHub Actions.
+
 Proyecto desarrollado como TP integrador de **desarrollo ágil asistido por IA**
 (en equipo con Claude).
 
